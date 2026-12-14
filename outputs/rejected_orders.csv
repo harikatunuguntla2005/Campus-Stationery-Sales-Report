@@ -1,0 +1,5 @@
+order_id,product_code,region,quantity,unit_price,rejection_reason
+O116,P01,North,1,40,Conflicting duplicate order ID
+O116,P02,South,2,10,Conflicting duplicate order ID
+O111,P03,South,-3,5,Quantity must be a positive whole number
+O114,P99,North,2,25,Unknown product code

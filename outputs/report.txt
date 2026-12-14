@@ -1,0 +1,32 @@
+CAMPUS STATIONERY SALES REPORT
+--------------------------------
+Original input rows: 18
+Exact duplicates removed: 1
+Accepted orders: 13
+Rejected records: 4
+Total accepted revenue: Rs. 1530
+
+CATEGORY REVENUE:
+category
+Books              680
+Office Supplies    450
+Writing            400
+
+REGION REVENUE:
+region
+North      600
+West       360
+South      300
+East       220
+Unknown     50
+
+FINDINGS:
+Highest revenue category: Books
+Revenue: Rs. 680
+
+Highest revenue region: North
+Revenue: Rs. 600
+
+LIMITATION:
+Orders with unknown regions cannot be assigned to a known region.
+These results describe observed synthetic sales, not estimated demand.

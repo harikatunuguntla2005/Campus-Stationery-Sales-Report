@@ -1,0 +1,14 @@
+order_id,product_code,region,quantity,unit_price,product_name,category,revenue
+O101,P01,North,5,40,Notebook,Books,200
+O102,P02,South,10,10,Blue Pen,Writing,100
+O103,P03,East,8,5,Pencil,Writing,40
+O104,P04,West,4,50,File,Office Supplies,200
+O105,P01,South,3,40,Notebook,Books,120
+O106,P02,North,12,10,Blue Pen,Writing,120
+O107,P03,East,6,5,Pencil,Writing,30
+O108,P04,West,2,50,File,Office Supplies,100
+O109,P01,North,7,40,Notebook,Books,280
+O110,P02,Unknown,5,10,Blue Pen,Writing,50
+O112,P04,East,3,50,File,Office Supplies,150
+O113,P02,West,6,10,Blue Pen,Writing,60
+O115,P01,South,2,40,Notebook,Books,80

@@ -1,0 +1,10 @@
+region,category,total_quantity,total_revenue,total_orders
+East,Office Supplies,3,150,1
+East,Writing,14,70,2
+North,Books,12,480,2
+North,Writing,12,120,1
+South,Books,5,200,2
+South,Writing,10,100,1
+Unknown,Writing,5,50,1
+West,Office Supplies,6,300,2
+West,Writing,6,60,1

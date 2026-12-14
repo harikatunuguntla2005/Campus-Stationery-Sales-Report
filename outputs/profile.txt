@@ -1,0 +1,35 @@
+CAMPUS STATIONERY DATA PROFILE
+--------------------------------
+Input rows: 18
+Input columns: 5
+
+Column data types:
+order_id          str
+product_code      str
+region            str
+quantity        int64
+unit_price      int64
+
+Missing values:
+order_id        0
+product_code    0
+region          1
+quantity        0
+unit_price      0
+
+Exact duplicate rows: 1
+
+Repeated order IDs: 2
+
+Exact duplicates removed: 1
+Conflicting records rejected: 2
+Accepted orders: 13
+Rejected records: 4
+Missing regions: 1
+
+Quality findings:
+1. Exact duplicate records were found.
+2. Some orders have missing regions.
+3. Invalid quantities and unknown products were found.
+
+Accepted revenue: Rs. 1530
